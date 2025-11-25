@@ -42,14 +42,11 @@ mvp_template/
 └── README.md                   # Dokumentasi Proyek
 ```
 
-## 🗄️ Desain Program
+##  Desain Program
 
-```
-<img width="555" height="286" alt="image" src="https://github.com/user-attachments/assets/64d2df8c-bfd2-437f-98a7-d02fae89f9ea" />
+<img width="483" height="246" alt="image" src="https://github.com/user-attachments/assets/6c3e56c4-27ef-4424-bc34-575176ca3f36" />
 
-```
-
-## 📄 Tabel: pembalap
+##  Tabel: pembalap
 
 Menyimpan data statistik dan informasi pembalap F1.
 
@@ -62,7 +59,7 @@ Menyimpan data statistik dan informasi pembalap F1.
 | poinMusim | INT | Total Poin Musim Ini |
 | jumlahMenang | INT | Total Kemenangan (Podium 1) |
 
-## 📄 Tabel: sirkuit
+##  Tabel: sirkuit
 
 Menyimpan data informasi lintasan balap.
 
@@ -75,13 +72,13 @@ Menyimpan data informasi lintasan balap.
 | kapasitas | INT | Kapasitas Penonton |
 | tahunDibangun | INT | Tahun Sirkuit Dibangun |
 
-## 🚀 Fitur Yang Tersedia
+##  Fitur Yang Tersedia
 
 - **CRUD Pembalap** → melihat, menambah, mengedit, menghapus data Pembalap
 - **CRUD Sirkuit** → melihat, menambah, mengedit, menghapus data Sirkuit
 - **Navigasi Modul** → berpindah antara menu Pembalap & Sirkuit
 
-## 🔄 Alur Program (Arsitektur MVP)
+##  Alur Program (Arsitektur MVP)
 
 1. **User mengakses index.php dengan parameter table**
    - `?table=sirkuit` → memanggil PresenterSirkuit
@@ -97,7 +94,7 @@ Menyimpan data informasi lintasan balap.
 
 6. **Output HTML ditampilkan ke browser user**
 
-## 📌 Data Manipulation (POST)
+##  Data Manipulation (POST)
 
 1. **User submit form** → data dikirim ke index.php
 
@@ -105,7 +102,7 @@ Menyimpan data informasi lintasan balap.
 
 3. **Setelah sukses** → dilakukan redirect ke halaman utama
 
-## 🔍 Detail Alur CRUD
+##  Detail Alur CRUD
 
 ### Create (Tambah Data)
 ```
